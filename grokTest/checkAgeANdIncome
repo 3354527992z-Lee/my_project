@@ -1,0 +1,8 @@
+def check_eligible(age, income):
+# 测试：check_eligible(20, 6000) → "合格"
+    if age >= 18 and income >= 5000:
+        return True
+    else:
+        False
+
+print(check_eligible(20, 6000))
